@@ -15,11 +15,12 @@ MAX_WORDS = 20
 
 
 def validate(line: str) -> None:
-    assert line, "line must not be empty"
-    assert line == line.strip(), "line must not be padded"
-    assert "\n" not in line and "\r" not in line, "line must be one line"
-    assert "  " not in line, "line must not contain double spaces"
-    assert line[-1] in ".!?", "line must end with sentence punctuation"
+    assert line, "an excuse must exist before it can fail"
+    assert line == line.strip(), "no padding around the confession"
+    assert "\n" not in line and "\r" not in line, "one breath, one line"
+    assert "  " not in line, "no double spaces to hide in"
+    assert line[-1] in ".!?", "land the sentence, then stop talking"
+    assert "hygiene" in line, "the punchline is the hygiene"
     assert len(line) <= MAX_CHARS, f"line exceeds {MAX_CHARS} characters"
     assert len(line.split()) <= MAX_WORDS, f"line exceeds {MAX_WORDS} words"
 
